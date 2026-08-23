@@ -1,0 +1,46 @@
+Array
+(
+    [USER] => www-data
+    [HOME] => /var/www
+    [HTTP_COOKIE] => _ga=GA1.1.1262703188.1741090587; _ga_PLKP4L2SZT=GS1.1.1744184677.2.1.1744185321.29.0.0
+    [HTTP_ACCEPT_LANGUAGE] => en-GB,en-US;q=0.9,en;q=0.8
+    [HTTP_ACCEPT_ENCODING] => gzip, deflate, br, zstd
+    [HTTP_SEC_FETCH_DEST] => document
+    [HTTP_SEC_FETCH_USER] => ?1
+    [HTTP_SEC_FETCH_MODE] => navigate
+    [HTTP_SEC_FETCH_SITE] => none
+    [HTTP_ACCEPT] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [HTTP_USER_AGENT] => Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+    [HTTP_UPGRADE_INSECURE_REQUESTS] => 1
+    [HTTP_SEC_CH_UA_PLATFORM] => "macOS"
+    [HTTP_SEC_CH_UA_MOBILE] => ?0
+    [HTTP_SEC_CH_UA] => "Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"
+    [HTTP_CONNECTION] => keep-alive
+    [HTTP_HOST] => urbanplanet-app.truinc.com
+    [REDIRECT_STATUS] => 200
+    [SERVER_NAME] => urbanplanet-app.truinc.com
+    [SERVER_PORT] => 443
+    [SERVER_ADDR] => 192.168.10.232
+    [REMOTE_USER] => 
+    [REMOTE_PORT] => 10282
+    [REMOTE_ADDR] => 192.168.10.1
+    [SERVER_SOFTWARE] => nginx/1.18.0
+    [GATEWAY_INTERFACE] => CGI/1.1
+    [HTTPS] => on
+    [REQUEST_SCHEME] => https
+    [SERVER_PROTOCOL] => HTTP/1.1
+    [DOCUMENT_ROOT] => /var/www/html/attentive-helper
+    [DOCUMENT_URI] => /add_subscriber.php
+    [REQUEST_URI] => /add_subscriber.php
+    [SCRIPT_NAME] => /add_subscriber.php
+    [CONTENT_LENGTH] => 
+    [CONTENT_TYPE] => 
+    [REQUEST_METHOD] => GET
+    [QUERY_STRING] => 
+    [SCRIPT_FILENAME] => /var/www/html/attentive-helper/add_subscriber.php
+    [PATH_INFO] => 
+    [FCGI_ROLE] => RESPONDER
+    [PHP_SELF] => /add_subscriber.php
+    [REQUEST_TIME_FLOAT] => 1761800751.7657
+    [REQUEST_TIME] => 1761800751
+)
